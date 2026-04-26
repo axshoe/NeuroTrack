@@ -236,6 +236,6 @@ MIMIC-IV requires completion of the PhysioNet Data Use Agreement before download
 
 ## Contact
 
-Angie Xiu | thexiulab.org | github.com/axshoe
+Angie Xiu | [thexiulab.org](https://thexiulab.org) | github.com/axshoe
 
 *NeuroTrack is research software. It is not a medical device and should not be used for direct clinical decision-making without appropriate clinical validation.*
