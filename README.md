@@ -2,7 +2,7 @@
 
 **Adverse Effect Trajectory Modeling for Migraine Preventives in Adolescent Females**
 
-Part of the [MiSOF Framework](https://thexiulab.org) (Migraine Stratification Outcomes Framework)
+Part of the [MiSOF Framework]([https://www.thexiulab.org/current-projects/the-migraine-stratification-framework-misof](url)) (Migraine Stratification Outcomes Framework)
 
 A Xiu Lab Project | [thexiulab.org](https://thexiulab.org) | [github.com/axshoe/NeuroTrack](https://github.com/axshoe/NeuroTrack)
 
