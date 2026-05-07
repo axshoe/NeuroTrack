@@ -5,3 +5,8 @@ __pycache__/
 .venv/
 *.parquet
 .env
+.idea/
+SETUP.md
+__pycache__/
+*.pyc
+.DS_Store
