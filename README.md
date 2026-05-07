@@ -102,10 +102,6 @@ NeuroTrack/
 │   └── viz/
 │       └── figures_real.py
 │
-├── docs/
-│   ├── lab_writeup.md
-│   └── NeuroTrack_Concepts_Reference.docx
-│
 └── results/                         # gitignored
 ```
 
